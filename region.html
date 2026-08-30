@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>지역 상세 — 아파트 가격 분석</title>
+  <script type="module" crossorigin src="/apartment-analysis-web/assets/region-Di9I93xl.js"></script>
+  <link rel="modulepreload" crossorigin href="/apartment-analysis-web/assets/status-D7g8TIkF.js">
+  <link rel="stylesheet" crossorigin href="/apartment-analysis-web/assets/status-CJkP3uCr.css">
+</head>
+<body>
+  <nav>
+    <a href="./index.html">전국 개요</a>
+    <a href="./region.html">지역 상세</a>
+  </nav>
+  <main>
+    <h1 id="title">지역 상세</h1>
+    <p class="sub">
+      Tier 2 샤드(<code class="mono">data/sgg/{sggCd}.json</code>)를 지역 선택 시에만
+      불러온다. 샤드 중앙값 58 KB · 최대 145 KB.
+    </p>
+
+    <p>
+      <label for="sgg">지역 &nbsp;</label>
+      <select id="sgg" disabled><option>데이터 로딩 중…</option></select>
+    </p>
+
+    <div id="status"></div>
+
+    <h2>단지 × 면적대 × 월</h2>
+    <div class="scroll"><table id="detail">
+      <thead>
+        <tr><th>단지</th><th>면적대</th><th class="num">월</th><th class="num">평당가</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table></div>
+  </main>
+</body>
+</html>

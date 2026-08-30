@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- robots.txt 는 이 발행물이 별도 public 저장소로 나가기 때문이다. 검색엔진에 안
+       걸리게 두 번 막는다 — robots.txt(크롤 자체) + 이 태그(색인). -->
+  <meta name="robots" content="noindex, nofollow" />
+  <title>아파트 가격 분석</title>
+  <!-- 경로는 전부 ./ 상대경로다. "/assets/…" 로 쓰면 project page 하위경로에서
+       404 가 된다. docs/GITHUB_PAGES.md R4 -->
+  <script type="module" crossorigin src="/apartment-analysis-web/assets/index-D_Uz1Io4.js"></script>
+  <link rel="modulepreload" crossorigin href="/apartment-analysis-web/assets/status-D7g8TIkF.js">
+  <link rel="stylesheet" crossorigin href="/apartment-analysis-web/assets/status-CJkP3uCr.css">
+</head>
+<body>
+  <nav>
+    <a href="./index.html">전국 개요</a>
+    <a href="./region.html">지역 상세</a>
+  </nav>
+  <main>
+    <h1>아파트 가격 분석</h1>
+    <p class="sub">
+      서울 25 자치구 + 경기 36 시·군·구 = 61개 지역 · 2010-01 ~ 2026-06 ·
+      기본 가격 계열은 <strong>추정 체결가</strong>다
+      (<code>docs/PRICE_ENGINE_SPEC.md</code>).
+    </p>
+
+    <!-- 데이터 상태 · 로딩 실패 안내가 여기 렌더된다 -->
+    <div id="status"></div>
+
+    <h2>지역별 요약</h2>
+    <div class="scroll"><table id="regions">
+      <thead>
+        <tr>
+          <th>지역</th><th>시도</th>
+          <th class="num">최근 평당가</th><th class="num">전월 대비</th><th class="num">표본</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table></div>
+  </main>
+</body>
+</html>
